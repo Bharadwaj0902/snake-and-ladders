@@ -4,6 +4,12 @@
 
 A single-player Python terminal game. Press Enter to roll a six-sided die and move across a 10 by 10 board. Reach or pass 100 to win.
 
+## Demo preview
+
+![Illustrated Snakes and Ladders board: roll five to climb to 95, then roll six to win at 101](./preview.svg)
+
+An example of the terminal game’s board and two turns.
+
 ## Play
 
 ```sh
